@@ -1,0 +1,7 @@
+# Ignorar arquivos temporários
+*.tmp
+*.log
+*.bak
+
+# Se não quiser versionar o exe gerado, descomente a linha abaixo:
+# dist/
